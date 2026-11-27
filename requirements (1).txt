@@ -1,0 +1,13 @@
+gradio
+pandas
+numpy
+scipy
+openpyxl
+statsmodels
+plotly
+gdown
+google-genai
+faiss-cpu
+rank-bm25
+pymupdf
+python-docx
